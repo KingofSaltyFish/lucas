@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   cleanUrls: true,
-  title: 'Lucas · Developer & Maker',
-  description: 'A high school developer portfolio exploring code, physics, games, and engineering.',
+  title: 'Lucas · Aspiring STEM Educator and Competitor',
+  description: 'Explore Lucas’s projects, STEM education interests, and math competitions.',
   head: [['meta', { name: 'theme-color', content: '#ededed' }]],
   themeConfig: {
     nav: [
@@ -11,6 +11,7 @@ export default defineConfig({
       {
         text: 'Projects',
         items: [
+          { text: 'All Projects', link: '/projects/' },
           { text: 'Kalman Filter Research', link: '/projects/kalman-filter-research' },
           { text: 'Showdown Arena', link: '/projects/showdown-arena' },
           { text: 'Block Clash', link: '/projects/block-clash' },
@@ -18,6 +19,8 @@ export default defineConfig({
           { text: 'Pong', link: '/projects/pong' }
         ]
       },
+      { text: 'Education', link: '/#education' },
+      { text: 'Competitions', link: '/#competitions' },
       { text: 'GitHub', link: 'https://github.com/KingofSaltyFish' }
     ],
     sidebar: {

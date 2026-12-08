@@ -2,55 +2,40 @@
 layout: home
 
 hero:
-  name: "Lucas"
-  text: "High School Developer & Maker"
-  tagline: I explore the boundary between code, physics, and play—then turn what I learn into working systems.
+  name: Lucas
+  text: Aspiring STEM Educator and Competitor
+  tagline: I build projects in code and physics, explore how people learn STEM, and put my problem-solving skills to the test in math competitions.
   actions:
     - theme: brand
-      text: Explore My Work
-      link: /projects/kalman-filter-research
+      text: Explore Projects
+      link: /projects/
     - theme: alt
-      text: GitHub ↗
-      link: https://github.com/KingofSaltyFish
+      text: Education
+      link: /#education
+    - theme: alt
+      text: Competitions
+      link: /#competitions
 
 features:
-  - icon: 📡
-    title: Kalman Filter Research
-    details: Fusing accelerometer and gyroscope data to estimate motion under noisy real-world measurements.
-    link: /projects/kalman-filter-research
-    linkText: Read the research story
-  - icon: ⚔️
-    title: Showdown Arena
-    details: A four-generation browser fighting game with procedural stages, character systems, and combat physics.
-    link: /projects/showdown-arena
-    linkText: Explore the game system
-  - icon: 🧊
-    title: Block Clash
-    details: A turn-based physics game shaped through iterative experiments in collision, rotation, and arena design.
-    link: /projects/block-clash
-    linkText: See the design iterations
-  - icon: 🕵️
-    title: Royale Impostor
-    details: A social deduction game that manages hidden roles, timed discussion, voting, and elimination in one page.
-    link: /projects/royale-impostor
-    linkText: Examine the state machine
-  - icon: 🏓
-    title: Pong
-    details: A browser arcade game with local multiplayer, an AI opponent, difficulty settings, and adjustable speed.
-    link: /projects/pong
-    linkText: Play the browser demo
+  - icon: 💻
+    title: Projects
+    details: Sensor fusion research, browser games, and other experiments in code and physics.
+    link: /projects/
+    linkText: See all projects
 ---
 
 <div class="home-intro">
 
-## I build to understand.
+## Education
 
-My projects begin with a question: How can noisy sensors reveal reliable motion? What makes a game system feel fair? How can a browser coordinate hidden information among a group of players? I answer by prototyping, measuring, revising, and documenting what changed.
+- **UBC Geering Up Engineering Outreach** · STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
+- **Schoolhouse.world** · Peer tutor. Top 5% for learners reached and positive ratings, and top 10% for tutoring hours.
+- **Engineering club** · Founder and president. Developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines.
 
-This portfolio focuses on the decisions behind the code—not just the finished screen.
+## Competitions
+
+- Canadian Senior Mathematics Contest (2025) · Student Honour Roll
+- Cayley Contest (2025) · Student Honour Roll
+- Seven-time school champion in math competitions
 
 </div>
-
-## More open-source work
-
-<GitHubProjects />
