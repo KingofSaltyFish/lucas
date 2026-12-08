@@ -1,5 +1,7 @@
 # Education
 
+Helping others accomplish
+
 ## UBC Geering Up Engineering Outreach
 
 STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
