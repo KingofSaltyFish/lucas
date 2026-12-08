@@ -19,8 +19,8 @@ export default defineConfig({
           { text: 'Pong', link: '/projects/pong' }
         ]
       },
-      { text: 'Education', link: '/#education' },
-      { text: 'Competitions', link: '/#competitions' },
+      { text: 'Education', link: '/education' },
+      { text: 'Competitions', link: '/competitions' },
       { text: 'GitHub', link: 'https://github.com/KingofSaltyFish' }
     ],
     sidebar: {

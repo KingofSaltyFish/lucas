@@ -11,10 +11,10 @@ hero:
       link: /projects/
     - theme: alt
       text: Education
-      link: /#education
+      link: /education
     - theme: alt
       text: Competitions
-      link: /#competitions
+      link: /competitions
 
 features:
   - icon: 💻
@@ -22,20 +22,14 @@ features:
     details: Sensor fusion research, browser games, and other experiments in code and physics.
     link: /projects/
     linkText: See all projects
+  - icon: 📚
+    title: Education
+    details: STEM outreach, peer tutoring, and hands-on engineering lessons.
+    link: /education
+    linkText: Explore teaching
+  - icon: 🏅
+    title: Competitions
+    details: Math competition results and honours.
+    link: /competitions
+    linkText: View results
 ---
-
-<div class="home-intro">
-
-## Education
-
-- **UBC Geering Up Engineering Outreach** · STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
-- **Schoolhouse.world** · Peer tutor. Top 5% for learners reached and positive ratings, and top 10% for tutoring hours.
-- **Engineering club** · Founder and president. Developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines.
-
-## Competitions
-
-- Canadian Senior Mathematics Contest (2025) · Student Honour Roll
-- Cayley Contest (2025) · Student Honour Roll
-- Seven-time school champion in math competitions
-
-</div>
