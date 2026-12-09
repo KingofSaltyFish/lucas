@@ -71,6 +71,8 @@ T indicates a tied rank.
 
 ![Music ensemble performing live](./music-performance.jpg)
 
+![Basketball team celebrating its tournament championship](./basketball-champions.jpg)
+
 </div>
 
 <style scoped>
@@ -92,5 +94,8 @@ T indicates a tied rank.
   object-fit: contain;
   border-radius: 8px;
   background: var(--vp-c-bg-soft);
+}
+.competition-photos img[alt="Basketball team celebrating its tournament championship"] {
+  filter: contrast(1.025);
 }
 </style>
