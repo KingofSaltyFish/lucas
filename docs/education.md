@@ -25,4 +25,36 @@ Learner feedback tags: Good explanations (107), Friendly (101), Interactive (89)
 
 ## Engineering club
 
-Founder and president. Developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines.
+I founded the Semiahmoo Engineering Club to give students of all experience levels a place to try engineering and have fun building together. As president, I developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines. In two years, we grew into a community of 80 people.
+
+<div class="project-links">
+  <a href="/engineering-club">Read the club backstory</a>
+  <a href="https://semiahmooengineering.com">Visit semiahmooengineering.com ↗</a>
+</div>
+
+<div class="engineering-club-photos">
+
+![Semiahmoo Engineering Club members gathered in the classroom](./engineering-club-group.jpg)
+
+![Semiahmoo Engineering Club workshop on the RP2040 Pico](./club-pico-workshop.jpg)
+
+</div>
+
+<style scoped>
+.engineering-club-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.engineering-club-photos p {
+  margin: 0;
+}
+
+.engineering-club-photos img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+</style>
