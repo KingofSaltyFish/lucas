@@ -8,7 +8,9 @@ STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
 
 ## Schoolhouse.world
 
-Peer tutor.
+I’m a high school student in Canada with nearly two years of tutoring experience. I help students build confidence in math by breaking tricky problems into manageable steps and keeping sessions interactive. My interest in mentoring grew out of my STEM activities. Outside of tutoring, I play basketball, chess, and saxophone, build electronics, and explore video games.
+
+[Read my Schoolhouse.world bio](https://schoolhouse.world/u/kingofsaltyfish)
 
 | Metric | Total | Schoolhouse rank |
 | --- | ---: | --- |
