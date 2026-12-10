@@ -1,6 +1,6 @@
 # Education
 
-Helping others accomplish
+Empowering others to achieve great things
 
 ## UBC Geering Up Engineering Outreach
 
