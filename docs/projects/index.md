@@ -14,6 +14,11 @@ hero:
       link: https://github.com/KingofSaltyFish
 
 features:
+  - icon: ❄️
+    title: Desktop Snow
+    details: A macOS menu bar app that turns your windows into ledges for falling snow, with snowball, snowman, and skiing modes.
+    link: /projects/desktop-snow
+    linkText: Explore Desktop Snow
   - icon: 🔬
     title: Science World Year 1 Research
     details: Investigated the relationship between AI use and academic performance among high school students through Science World’s Future Science Leaders program.
