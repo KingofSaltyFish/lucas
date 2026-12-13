@@ -76,6 +76,8 @@ T indicates a tied rank.
 
 ![Basketball team celebrating its tournament championship](./basketball-champions.jpg)
 
+![Speaking onstage with a microphone](./speaking-onstage.jpg)
+
 </div>
 
 <style scoped>
