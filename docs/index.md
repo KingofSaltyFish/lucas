@@ -81,4 +81,8 @@ I’m Lucas Ma, a high school student who enjoys building things and helping oth
   border-radius: 6px;
   box-shadow: 0 8px 20px rgb(0 0 0 / 18%);
 }
+
+.about-photos p + p img {
+  clip-path: inset(1% 0 0 round 6px);
+}
 </style>
