@@ -3,8 +3,7 @@ layout: home
 
 hero:
   name: '<span style="position:relative;top:-8px"><span style="color:#fff;-webkit-text-fill-color:currentColor;-webkit-text-stroke:1px #181818">Lucas</span> <span style="color:#c10d05;-webkit-text-fill-color:currentColor">Ma</span></span>'
-  text: Aspiring STEM Educator and Competitor
-  tagline: I build projects in code and physics, explore how people learn STEM, and put my problem-solving skills to the test in math competitions.
+  text: '<span class="portfolio-hero-title">Aspiring STEM Educator and Competitor</span>'
   actions:
     - theme: brand
       text: Explore Projects
@@ -33,3 +32,18 @@ features:
     link: /competitions
     linkText: View results
 ---
+
+<div class="home-intro">
+
+## About me
+
+I’m Lucas Ma, a high school student who enjoys building things and helping others learn. I tutor math through Schoolhouse.world and started the Semiahmoo Engineering Club so students at my school could try engineering for themselves. Outside of STEM, I enjoy playing basketball, chess, and saxophone.
+
+</div>
+
+<style>
+.VPHero .text:has(.portfolio-hero-title) {
+  margin: 12px auto 0;
+  text-align: center;
+}
+</style>
