@@ -21,7 +21,7 @@ features:
     linkText: Explore Desktop Snow
   - icon: 🔬
     title: Science World Year 1 Research
-    details: Investigated the relationship between AI use and academic performance among high school students through Science World’s Future Science Leaders program.
+    details: Investigated the relationship between AI use and academic performance among high school students.
   - icon: ⚙️
     title: Oil Collection System
     details: My STEM LP team built a cost-effective system to collect oil during a leak.
