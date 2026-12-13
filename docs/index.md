@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: Lucas
+  name: '<span style="color:#fff;-webkit-text-fill-color:currentColor;-webkit-text-stroke:1px #181818">Lucas</span> <span style="color:#c10d05;-webkit-text-fill-color:currentColor">Ma</span>'
   text: Aspiring STEM Educator and Competitor
   tagline: I build projects in code and physics, explore how people learn STEM, and put my problem-solving skills to the test in math competitions.
   actions:
