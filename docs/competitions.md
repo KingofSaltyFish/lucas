@@ -65,6 +65,9 @@ T indicates a tied rank.
 
 ## Other accomplishments
 
+- 2026 Geering Engineering Design Competition 2nd Place
+- 2026 Surrey Jazz Festival Top Junior Band
+
 <div class="competition-photos">
 
 ![Team’s engineering competition build](./engineering-build.jpg)
