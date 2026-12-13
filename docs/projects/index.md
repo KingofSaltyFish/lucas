@@ -22,6 +22,8 @@ features:
   - icon: 🔬
     title: Science World Year 1 Research
     details: Investigated the relationship between AI use and academic performance among high school students.
+    link: /projects/science-world-year-1-research
+    linkText: Read the research backstory
   - icon: ⚙️
     title: Oil Collection System
     details: My STEM LP team built a cost-effective system to collect oil during a leak.
