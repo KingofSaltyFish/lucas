@@ -37,7 +37,7 @@ features:
 
 ## About me
 
-I’m Lucas Ma, a high school student who enjoys building things and helping others learn. I tutor math through Schoolhouse.world and started the Semiahmoo Engineering Club so students at my school could try engineering for themselves. Outside of STEM, I enjoy playing basketball, chess, and saxophone.
+I’m Lucas Ma, a high school student who enjoys building things and helping others learn. I tutor math through Schoolhouse.world and started the Semiahmoo Engineering Club so students at my school could try engineering for themselves. Outside of STEM, I enjoy playing basketball, chess, and saxophone, and designing electronics.
 
 
 <div class="about-photos">
