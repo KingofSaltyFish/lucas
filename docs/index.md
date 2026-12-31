@@ -9,7 +9,7 @@ hero:
       text: Explore Projects
       link: /projects/
     - theme: alt
-      text: Education
+      text: Experience
       link: /education
     - theme: alt
       text: Competitions
@@ -22,7 +22,7 @@ features:
     link: /projects/
     linkText: See all projects
   - icon: 📚
-    title: Education
+    title: Experience
     details: STEM outreach, peer tutoring, and hands-on engineering lessons.
     link: /education
     linkText: Explore teaching
