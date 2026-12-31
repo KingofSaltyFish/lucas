@@ -1,20 +1,21 @@
-# Education
+# Experience
 
 Empowering others to achieve great things
 
-## UBC Geering Up Engineering Outreach
+## Engineering club
 
-STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
+I founded the Semiahmoo Engineering Club to give students of all experience levels a place to try engineering and have fun building together. As president, I developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines. In two years, we grew into a community of 80 people.
 
-In Geering Up’s STEM LP program, I spent the year developing engineering and science skills, then put them to work in a summer-long team project. We built Project OASIS, a cost-effective system for collecting oil during a spill, and presented our prototype at the STEM-LP Gala.
-
-I also spent two weeks as a Junior Instructor at a Geering Up summer camp. I guided younger campers through the activities, helped them work through the material when they got stuck, and aimed to be a role model they could turn to for help.
+<div class="project-links">
+  <a href="/engineering-club">Read the club backstory</a>
+  <a href="https://semiahmooengineering.com">Visit semiahmooengineering.com ↗</a>
+</div>
 
 <div class="education-photos">
 
-![STEM LP teammates together outdoors](./stem-lp-team.jpg)
+![Semiahmoo Engineering Club members gathered in the classroom](./engineering-club-group.jpg)
 
-![Project OASIS prototype and poster at the STEM-LP Gala](./stem-lp-oasis.jpg)
+![Semiahmoo Engineering Club workshop on the RP2040 Pico](./club-pico-workshop.jpg)
 
 </div>
 
@@ -35,20 +36,19 @@ I’m a high school student in Canada with nearly two years of tutoring experien
 
 Learner feedback tags: Good explanations (107), Friendly (101), Interactive (89), Patient (80), and Fun (64).
 
-## Engineering club
+## UBC Geering Up Engineering Outreach
 
-I founded the Semiahmoo Engineering Club to give students of all experience levels a place to try engineering and have fun building together. As president, I developed 20 interactive lessons and hosted weekly sessions across three engineering disciplines. In two years, we grew into a community of 80 people.
+STEM Ambassador. Previously a STEM Leader-in-Training and Junior Instructor.
 
-<div class="project-links">
-  <a href="/engineering-club">Read the club backstory</a>
-  <a href="https://semiahmooengineering.com">Visit semiahmooengineering.com ↗</a>
-</div>
+In Geering Up’s STEM LP program, I spent the year developing engineering and science skills, then put them to work in a summer-long team project. We built Project OASIS, a cost-effective system for collecting oil during a spill, and presented our prototype at the STEM-LP Gala.
+
+I also spent two weeks as a Junior Instructor at a Geering Up summer camp. I guided younger campers through the activities, helped them work through the material when they got stuck, and aimed to be a role model they could turn to for help.
 
 <div class="education-photos">
 
-![Semiahmoo Engineering Club members gathered in the classroom](./engineering-club-group.jpg)
+![STEM LP teammates together outdoors](./stem-lp-team.jpg)
 
-![Semiahmoo Engineering Club workshop on the RP2040 Pico](./club-pico-workshop.jpg)
+![Project OASIS prototype and poster at the STEM-LP Gala](./stem-lp-oasis.jpg)
 
 </div>
 
